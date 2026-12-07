@@ -1,0 +1,375 @@
+{
+  "scope": "synthetic fixture",
+  "threshold_bits": 8,
+  "counts": {
+    "EXACT": 14,
+    "REVIEW": 4,
+    "NO_MATCH": 2
+  },
+  "xlsx_written": 14,
+  "legacy_xls": {
+    "mode": "report_only",
+    "written": 0,
+    "counts": {
+      "EXACT": 14,
+      "REVIEW": 4,
+      "NO_MATCH": 2
+    }
+  },
+  "rows": [
+    {
+      "rus_row": 2,
+      "rus_id": "RUS-041",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 2,
+          "it_id": "IT-001",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-001-R"
+    },
+    {
+      "rus_row": 3,
+      "rus_id": "RUS-009",
+      "status": "EXACT",
+      "reason": "Совпали нормализованные пиксели.",
+      "candidates": [
+        {
+          "it_row": 3,
+          "it_id": "IT-002",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "pixels",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-002-R"
+    },
+    {
+      "rus_row": 4,
+      "rus_id": "RUS-014",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 2,
+          "it_id": "IT-001",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-001-R"
+    },
+    {
+      "rus_row": 5,
+      "rus_id": "RUS-027",
+      "status": "REVIEW",
+      "reason": "У нескольких товаров IT близкие pHash.",
+      "candidates": [
+        {
+          "it_row": 4,
+          "it_id": "IT-003",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "phash",
+          "distance": 0
+        },
+        {
+          "it_row": 9,
+          "it_id": "IT-008",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "phash",
+          "distance": 8
+        },
+        {
+          "it_row": 14,
+          "it_id": "IT-013",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "phash",
+          "distance": 8
+        }
+      ],
+      "proposed_value": null
+    },
+    {
+      "rus_row": 6,
+      "rus_id": "RUS-013",
+      "status": "REVIEW",
+      "reason": "У нескольких товаров IT близкие pHash.",
+      "candidates": [
+        {
+          "it_row": 5,
+          "it_id": "IT-004",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "phash",
+          "distance": 6
+        },
+        {
+          "it_row": 15,
+          "it_id": "IT-014",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "phash",
+          "distance": 8
+        }
+      ],
+      "proposed_value": null
+    },
+    {
+      "rus_row": 7,
+      "rus_id": "RUS-052",
+      "status": "REVIEW",
+      "reason": "Фото совпало с несколькими строками IT.",
+      "candidates": [
+        {
+          "it_row": 19,
+          "it_id": "IT-018",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        },
+        {
+          "it_row": 20,
+          "it_id": "IT-019",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": null
+    },
+    {
+      "rus_row": 8,
+      "rus_id": "RUS-003",
+      "status": "NO_MATCH",
+      "reason": "На строке RUS нет привязанного фото.",
+      "candidates": [],
+      "proposed_value": null
+    },
+    {
+      "rus_row": 9,
+      "rus_id": "RUS-034",
+      "status": "REVIEW",
+      "reason": "Целевая ячейка RUS уже заполнена.",
+      "candidates": [
+        {
+          "it_row": 6,
+          "it_id": "IT-005",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": null
+    },
+    {
+      "rus_row": 10,
+      "rus_id": "RUS-016",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 7,
+          "it_id": "IT-006",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-006-R"
+    },
+    {
+      "rus_row": 11,
+      "rus_id": "RUS-028",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 9,
+          "it_id": "IT-008",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-008-R"
+    },
+    {
+      "rus_row": 12,
+      "rus_id": "RUS-012",
+      "status": "NO_MATCH",
+      "reason": "Среди декодируемых фото IT нет совпадения в пределах порога.",
+      "candidates": [],
+      "proposed_value": null
+    },
+    {
+      "rus_row": 13,
+      "rus_id": "RUS-021",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 10,
+          "it_id": "IT-009",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-009-R"
+    },
+    {
+      "rus_row": 14,
+      "rus_id": "RUS-002",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 11,
+          "it_id": "IT-010",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-010-R"
+    },
+    {
+      "rus_row": 15,
+      "rus_id": "RUS-063",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 12,
+          "it_id": "IT-011",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-011-R"
+    },
+    {
+      "rus_row": 16,
+      "rus_id": "RUS-025",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 13,
+          "it_id": "IT-012",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-012-R"
+    },
+    {
+      "rus_row": 17,
+      "rus_id": "RUS-031",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 14,
+          "it_id": "IT-013",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-013-R"
+    },
+    {
+      "rus_row": 18,
+      "rus_id": "RUS-010",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 15,
+          "it_id": "IT-014",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-014-R"
+    },
+    {
+      "rus_row": 19,
+      "rus_id": "RUS-006",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 16,
+          "it_id": "IT-015",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-015-R"
+    },
+    {
+      "rus_row": 20,
+      "rus_id": "RUS-020",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 17,
+          "it_id": "IT-016",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-016-R"
+    },
+    {
+      "rus_row": 21,
+      "rus_id": "RUS-032",
+      "status": "EXACT",
+      "reason": "Совпали байты фото.",
+      "candidates": [
+        {
+          "it_row": 18,
+          "it_id": "IT-017",
+          "source_photo_count": 1,
+          "source_field_present": true,
+          "method": "bytes",
+          "distance": 0
+        }
+      ],
+      "proposed_value": "IT-017-R"
+    }
+  ]
+}
