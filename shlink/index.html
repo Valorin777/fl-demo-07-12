@@ -3,51 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Интерактивная проверка импорта коротких ссылок, перехода и восстановления из резервной копии.">
-  <title>Shlink | Импорт и восстановление</title>
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="./demo.css">
-  <script src="./demo.js" defer></script>
+  <meta name="robots" content="noindex">
+  <title>Сайт переехал</title>
+  <link rel="canonical" href="https://valorin777.github.io/shlink-restore-demo/">
+  <script>location.replace("https://valorin777.github.io/shlink-restore-demo/" + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://valorin777.github.io/shlink-restore-demo/"></noscript>
 </head>
-<body>
-  <main class="page">
-    <nav aria-label="Навигация"><a href="../">Все демонстрации</a></nav>
-    <header class="shlink-intro">
-      <h1>Импорт и восстановление Shlink</h1>
-      <p>Загрузите 500 учебных записей, выполните тестовый переход и восстановите ссылки вместе со статистикой.</p>
-    </header>
-
-    <section class="panel shlink-workspace" aria-labelledby="demo-title">
-      <div class="demo-title"><h2 id="demo-title">Интерактивный стенд</h2><span>Симуляция в браузере</span></div>
-      <p>Демобаза работает в памяти вкладки. При перезагрузке стенд начинается заново.</p>
-      <dl class="metrics demo-metrics">
-        <div><dt>Строк CSV</dt><dd id="rows-count">0</dd></div>
-        <div><dt>Ссылок в демобазе</dt><dd id="links-count">0</dd></div>
-        <div><dt>Пропущено при импорте</dt><dd id="skipped-count">0</dd></div>
-        <div><dt>Тестовых переходов</dt><dd id="visits-count">0</dd></div>
-      </dl>
-      <ol class="demo-steps">
-        <li><div><h3>Импорт</h3><p>Проверка URL и повторяющихся коротких имён.</p></div><button id="import-csv" class="demo-button primary" type="button">Импортировать CSV</button></li>
-        <li><div><h3>Переход</h3><p>Откройте контрольную ссылку внутри демо.</p></div><div class="step-tools"><label class="visually-hidden" for="short-link">Контрольная ссылка</label><select id="short-link" disabled><option value="utm-demo">/utm-demo</option><option value="ru-title">/ru-title</option><option value="demo-004">/demo-004</option></select><button id="test-redirect" class="demo-button" type="button" disabled>Открыть короткую ссылку</button></div></li>
-        <li><div><h3>Резервная копия</h3><p>Сохраните снимок ссылок и переходов.</p></div><div class="step-tools"><button id="make-backup" class="demo-button" type="button" disabled>Создать копию</button><a id="download-backup" hidden download="shlink-demo-backup.json">Скачать JSON</a></div></li>
-        <li><div><h3>Восстановление</h3><p>Освободите учебную демобазу и загрузите снимок.</p></div><div class="step-tools"><button id="clear-store" class="demo-button" type="button" disabled>Очистить демобазу</button><button id="restore-backup" class="demo-button" type="button" disabled>Восстановить копию</button></div></li>
-      </ol>
-      <p id="demo-status" class="demo-status" role="status">Начните с импорта учебного CSV.</p>
-      <section id="demo-destination" class="demo-destination" aria-labelledby="destination-title" hidden>
-        <h3 id="destination-title">Назначение тестового перехода</h3>
-        <p><strong id="redirect-slug"></strong> <span>→ HTTP 302 в демонстрации</span></p>
-        <p id="redirect-url"></p>
-        <dl><div><dt>Заголовок</dt><dd id="redirect-name"></dd></div><div><dt>Метки</dt><dd id="redirect-tags"></dd></div></dl>
-      </section>
-    </section>
-
-    <section class="panel" aria-labelledby="proof-title">
-      <h2 id="proof-title">Проверка официального Shlink 5.1.9</h2>
-      <p>На отдельном локальном стенде импортировали и восстановили 498 ссылок и один тестовый переход. Импорт пропустил повтор короткого имени и некорректный URL. При восстановлении сохранились адрес назначения, UTM-параметры, заголовок и метки.</p>
-      <figure><img src="./shlink-acceptance.png" width="1120" height="650" loading="lazy" alt="Протокол локального прогона. Из 500 строк импортированы и восстановлены 498 ссылок, сохранён один переход, проверены HTTP 302 и целостность SQLite."></figure>
-      <p>Для истории внешнего провайдера нужна доступная выгрузка. Для переноса действующего домена нужен доступ к DNS.</p>
-      <p class="links"><a href="./links.csv" download>Скачать учебный CSV</a></p>
-    </section>
-  </main>
-</body>
+<body><main><a href="https://valorin777.github.io/shlink-restore-demo/">Открыть сайт</a></main></body>
 </html>

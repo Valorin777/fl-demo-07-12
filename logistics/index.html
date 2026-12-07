@@ -3,94 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Грузовые перевозки | Расчёт маршрута</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+  <meta name="robots" content="noindex">
+  <title>Сайт переехал</title>
+  <link rel="canonical" href="https://valorin777.github.io/freight-route-demo/">
+  <script>location.replace("https://valorin777.github.io/freight-route-demo/" + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://valorin777.github.io/freight-route-demo/"></noscript>
 </head>
-<body>
-  <a class="skip-link" href="#home">К основному содержанию</a>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="home-link" href="#home">Грузовые перевозки</a>
-      <span class="top-context">Концепт интерфейса</span>
-    </div>
-  </header>
-
-  <main class="wrap" id="home" tabindex="-1">
-    <section class="hero" aria-labelledby="page-title">
-      <img class="hero-image" src="./assets/freight-terminal.webp" width="1774" height="887" alt="" decoding="async" fetchpriority="high">
-      <div class="hero-content">
-        <h1 id="page-title">Доставка<br>начинается<br>с маршрута</h1>
-        <p>Укажите откуда, куда и какой груз нужно перевезти.</p>
-        <a class="action hero-action" href="#calculator">Перейти к расчёту<span aria-hidden="true">↘</span></a>
-      </div>
-    </section>
-
-    <section class="calculator" id="calculator" aria-labelledby="calculator-title">
-      <div class="calculator-intro">
-        <h2 id="calculator-title">Расчёт перевозки</h2>
-        <p>Сначала проверьте маршрут и параметры груза.</p>
-      </div>
-
-      <section id="error-summary" class="form-state errors" role="alert" tabindex="-1" aria-labelledby="error-title" hidden>
-        <h3 id="error-title">Проверьте поля</h3>
-        <ul id="error-list"></ul>
-      </section>
-
-      <section id="calc-success" class="form-state success" tabindex="-1" aria-labelledby="success-title" hidden>
-        <div class="success-heading"><span class="success-mark" aria-hidden="true">✓</span><h3 id="success-title">Данные для расчёта готовы</h3></div>
-        <dl class="summary">
-          <div class="summary-item"><dt>Маршрут</dt><dd id="summary-route"></dd></div>
-          <div class="summary-item"><dt>Груз</dt><dd id="summary-cargo"></dd></div>
-        </dl>
-        <p>Стоимость и срок можно уточнить после согласования условий перевозки.</p>
-        <button class="text-action" id="edit-details" type="button">Изменить параметры</button>
-      </section>
-
-      <form class="calc-form" id="calc-form" novalidate>
-        <fieldset class="route">
-          <legend>Маршрут</legend>
-          <div class="field">
-            <label for="from">Откуда</label>
-            <input id="from" name="from" type="text" autocomplete="off" placeholder="Пункт отправления" maxlength="100" required aria-describedby="from-error">
-            <p class="field-error" id="from-error" hidden></p>
-          </div>
-          <div class="field">
-            <label for="to">Куда</label>
-            <input id="to" name="to" type="text" autocomplete="off" placeholder="Пункт назначения" maxlength="100" required aria-describedby="to-error">
-            <p class="field-error" id="to-error" hidden></p>
-          </div>
-        </fieldset>
-
-        <fieldset class="cargo">
-          <legend>Параметры груза</legend>
-          <div class="cargo-grid">
-            <div class="field">
-              <label for="weight">Масса, кг</label>
-              <input id="weight" name="weight" type="text" inputmode="decimal" autocomplete="off" maxlength="15" required aria-describedby="weight-error">
-              <p class="field-error" id="weight-error" hidden></p>
-            </div>
-            <div class="field">
-              <label for="length">Длина, см</label>
-              <input id="length" name="length" type="text" inputmode="decimal" autocomplete="off" maxlength="15" required aria-describedby="length-error">
-              <p class="field-error" id="length-error" hidden></p>
-            </div>
-            <div class="field">
-              <label for="width">Ширина, см</label>
-              <input id="width" name="width" type="text" inputmode="decimal" autocomplete="off" maxlength="15" required aria-describedby="width-error">
-              <p class="field-error" id="width-error" hidden></p>
-            </div>
-            <div class="field">
-              <label for="height">Высота, см</label>
-              <input id="height" name="height" type="text" inputmode="decimal" autocomplete="off" maxlength="15" required aria-describedby="height-error">
-              <p class="field-error" id="height-error" hidden></p>
-            </div>
-          </div>
-        </fieldset>
-
-        <button class="action calc-action" type="submit">Проверить маршрут<span aria-hidden="true">→</span></button>
-      </form>
-    </section>
-  </main>
-</body>
+<body><main><a href="https://valorin777.github.io/freight-route-demo/">Открыть сайт</a></main></body>
 </html>

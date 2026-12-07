@@ -3,73 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Интерактивная проверка обработки подписанного события оплаты из 1С.">
-  <title>1С → Битрикс | Событие оплаты</title>
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="./demo.css">
-  <script src="./demo.js" defer></script>
+  <meta name="robots" content="noindex">
+  <title>Сайт переехал</title>
+  <link rel="canonical" href="https://valorin777.github.io/bitrix-payment-demo/">
+  <script>location.replace("https://valorin777.github.io/bitrix-payment-demo/" + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://valorin777.github.io/bitrix-payment-demo/"></noscript>
 </head>
-<body>
-  <main class="page">
-    <header>
-      <a href="../">Все демонстрации</a>
-      <h1>Оплата из 1С в Битрикс</h1>
-      <p class="lede">Отправьте подписанное событие и посмотрите, как обработчик меняет состояние заказа и ведёт журнал.</p>
-    </header>
-
-    <section class="panel" aria-labelledby="demo-title">
-      <div class="demo-title"><h2 id="demo-title">Интерактивный стенд</h2><span>Имитация D7 в браузере</span></div>
-      <p>Учебные заказы и события живут в памяти вкладки.</p>
-      <div class="workbench">
-        <form id="event-form" novalidate>
-          <label for="scenario">Сценарий</label>
-          <select id="scenario">
-            <option value="paid">Полная оплата</option>
-            <option value="repeat">Повтор события</option>
-            <option value="missing">Заказ отсутствует</option>
-            <option value="amount">Несовпадение суммы</option>
-            <option value="currency">Несовпадение валюты</option>
-            <option value="multiple">Несколько оплат</option>
-            <option value="partial">Частичная оплата</option>
-            <option value="unsupported">Неизвестный тип события</option>
-            <option value="auth">Недействительная подпись</option>
-          </select>
-          <p class="muted scenario-hint" id="scenario-hint" hidden></p>
-          <label for="request-json">Тело запроса, JSON</label>
-          <textarea id="request-json" rows="9" spellcheck="false" autocomplete="off" required></textarea>
-          <div class="actions">
-            <button type="submit" id="submit-event">Отправить событие</button>
-            <button type="button" class="secondary" id="reset-demo">Начать заново</button>
-          </div>
-        </form>
-
-        <section class="response" aria-labelledby="response-title">
-          <h3 id="response-title">Ответ обработчика</h3>
-          <p id="response-http" class="http-result" role="status">HTTP —</p>
-          <pre id="response-json" aria-label="Тело ответа">{}</pre>
-          <dl class="order-state">
-            <div><dt>Тестовый заказ</dt><dd id="order-id">ORDER-100</dd></div>
-            <div><dt>Состояние</dt><dd id="paid-state">Оплата не зарегистрирована</dd></div>
-          </dl>
-        </section>
-      </div>
-
-      <section class="demo-journal" aria-labelledby="journal-title">
-        <div class="journal-title"><h3 id="journal-title">Журнал событий</h3><span><strong id="journal-count">0</strong> записей</span></div>
-        <div class="table-scroll" tabindex="0" aria-label="Журнал событий оплаты"><table>
-          <thead><tr><th scope="col">Событие</th><th scope="col">Заказ</th><th scope="col">Код</th><th scope="col">Результат</th></tr></thead>
-          <tbody id="journal-body"></tbody>
-        </table></div>
-        <p id="journal-empty" class="muted">Обработанных событий пока нет.</p>
-      </section>
-    </section>
-
-    <section class="panel" aria-labelledby="proof-title">
-      <h2 id="proof-title">Проверка локального PHP-стенда</h2>
-      <p>Шесть групп проверок и 11 HTTP-запросов прошли на учебных заказах в SQLite. Полная оплата изменила состояние один раз. Подозрительные события были отклонены, а расхождения по сумме, валюте и структуре оплат направлены на ручную сверку.</p>
-      <figure><img src="./bitrix-journal.png" width="1120" height="485" loading="lazy" alt="Снимок тестового журнала PHP-стенда. Видны одна зарегистрированная оплата, отсутствующий заказ и четыре причины для ручной сверки."></figure>
-      <p>Подключение штатного D7 проверяется на тестовом контуре Битрикс с версией модуля, внешним идентификатором заказа и согласованной моделью частичных оплат.</p>
-    </section>
-  </main>
-</body>
+<body><main><a href="https://valorin777.github.io/bitrix-payment-demo/">Открыть сайт</a></main></body>
 </html>

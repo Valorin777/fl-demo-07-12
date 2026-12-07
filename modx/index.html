@@ -3,87 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <title>Заявка и диалог</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./demo-api.js" defer></script>
-  <script src="./app.js" defer></script>
+  <meta name="robots" content="noindex">
+  <title>Сайт переехал</title>
+  <link rel="canonical" href="https://valorin777.github.io/modx-chat-handoff-demo/">
+  <script>location.replace("https://valorin777.github.io/modx-chat-handoff-demo/" + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://valorin777.github.io/modx-chat-handoff-demo/"></noscript>
 </head>
-<body>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Заявка и диалог</a>
-      <span class="demo-mode"><span aria-hidden="true"></span>Браузерная имитация</span>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section id="form-view" aria-labelledby="form-title">
-      <div class="intro">
-        <p class="step">Шаг 1 из 2</p>
-        <h1 id="form-title">Заявка на консультацию</h1>
-        <p>Оставьте контакт один раз. Демо-бот продолжит разговор по этой заявке.</p>
-      </div>
-      <div class="layout">
-        <form class="application card" id="lead-form">
-          <div class="field"><label for="name">Имя</label><input id="name" name="name" required maxlength="80" value="Демо-клиент" autocomplete="off"></div>
-          <div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" required maxlength="24" type="tel" value="+7 000 000-00-00" autocomplete="off"></div>
-          <div class="field"><label for="purpose">Вопрос</label><textarea id="purpose" name="purpose" required maxlength="250" rows="3">Хочу обсудить внедрение формы</textarea></div>
-          <p class="fine">Используйте вымышленные данные из формы. Демо работает в этой вкладке и сбрасывается при перезагрузке.</p>
-          <button type="submit" id="submit-form" class="primary">Отправить заявку</button>
-          <p id="form-feedback" class="feedback" role="alert" hidden></p>
-        </form>
-
-        <aside class="handoff" aria-labelledby="handoff-title">
-          <h2 id="handoff-title">Маршрут заявки</h2>
-          <ol class="route">
-            <li><span class="route-index">1</span><div><strong>Форма MODX / FormIt</strong><small>Имя и телефон вводятся один раз</small></div></li>
-            <li><span class="route-index">2</span><div><strong>Тестовая сделка amoCRM</strong><small>Ответ имитируется в этой вкладке</small></div></li>
-            <li><span class="route-index">3</span><div><strong>Демо-бот Salebot / Telegram</strong><small>Одноразовая ссылка связывает диалог со сделкой</small></div></li>
-          </ol>
-          <div class="channel"><button type="button" class="channel-off" id="max-disabled" disabled>MAX отключён</button><a id="open-without-start" href="?view=bot">Открыть демо-бот без заявки</a></div>
-          <details class="test-options" id="test-options">
-            <summary>Проверка ошибок</summary>
-            <label for="simulate-failure"><input id="simulate-failure" type="checkbox" form="lead-form">Имитировать отказ CRM</label>
-            <label for="expire-now"><input id="expire-now" type="checkbox" form="lead-form">Создать просроченную ссылку</label>
-          </details>
-        </aside>
-      </div>
-    </section>
-
-    <section id="bot-view" aria-labelledby="bot-title" hidden>
-      <div class="intro">
-        <p class="step">Шаг 2 из 2</p>
-        <h1 id="bot-title" tabindex="-1">Диалог по заявке</h1>
-        <p>Демо-бот получает контекст из одноразовой ссылки.</p>
-      </div>
-      <div class="layout bot-layout">
-        <div class="conversation card">
-          <div class="chat-head"><div class="chat-avatar" aria-hidden="true">Д</div><div><h2>Демо-бот</h2><p id="chat-status" role="status">Проверяем ссылку…</p></div></div>
-          <ol class="chat-feed" id="chat-feed" aria-live="polite" aria-label="Сообщения"></ol>
-          <form id="chat-form" class="chat-form">
-            <label for="chat-message">Сообщение</label>
-            <div class="composer">
-              <input id="chat-message" maxlength="500" placeholder="Напишите вопрос" autocomplete="off" required disabled>
-              <button type="submit" class="primary" id="send-message" disabled>Отправить</button>
-            </div>
-          </form>
-        </div>
-        <aside class="handoff chat-aside" aria-labelledby="link-title">
-          <h2 id="link-title">Данные заявки</h2>
-          <p id="link-state">Проверяем одноразовую ссылку.</p>
-          <a class="back-link" href="./">Вернуться к форме</a>
-        </aside>
-      </div>
-    </section>
-  </main>
-
-  <dialog id="crm-result" aria-labelledby="result-title">
-    <div class="dialog-tick" aria-hidden="true">✓</div>
-    <h2 id="result-title">Тестовая заявка принята</h2>
-    <p>Откройте демо-бота по одноразовой ссылке. Он продолжит разговор с вашей заявки.</p>
-    <a class="primary" id="open-bot" href="?view=bot" autofocus>Открыть демо-бот</a>
-    <form method="dialog"><button type="submit" class="secondary">Закрыть</button></form>
-  </dialog>
-</body>
+<body><main><a href="https://valorin777.github.io/modx-chat-handoff-demo/">Открыть сайт</a></main></body>
 </html>

@@ -1,87 +1,13 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Интерактивная проверка сопоставления товаров по встроенным фото на учебных XLSX.">
-    <title>Сопоставление товаров по фото</title>
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="photo.css">
-    <script defer src="fixture-data.js"></script>
-    <script defer src="match.js"></script>
-  </head>
-  <body>
-    <main class="page photo-page">
-      <header>
-        <a href="../">Все демо</a>
-        <h1>Сопоставление товаров по фото</h1>
-        <p class="lede">Сверьте встроенные фотографии из учебных книг IT и RUS. Похожие изображения попадают на ручную проверку, а однозначные совпадения дают значение для переноса.</p>
-      </header>
-
-      <section class="panel match-panel" aria-labelledby="match-title">
-        <h2 id="match-title">Проверка 20 строк RUS</h2>
-        <p>Страница сравнивает цифровые отпечатки, заранее извлечённые из приложенных книг. Пересчёт выполняется в браузере на этом наборе.</p>
-        <form id="match-form" class="match-controls">
-          <label for="threshold">Допустимое расстояние pHash, бит из 64
-            <input id="threshold" type="number" min="0" max="64" step="1" value="8" required aria-describedby="threshold-help">
-          </label>
-          <button type="submit" id="run-match">Запустить сравнение</button>
-        </form>
-        <p class="muted" id="threshold-help">Чем выше порог, тем больше похожих фото в очереди проверки. Порог не влияет на перенос точных совпадений.</p>
-        <div class="metrics match-metrics" aria-label="Результаты сравнения">
-          <div class="metric-exact"><strong id="count-exact">—</strong><span>Точно совпали</span></div>
-          <div class="metric-review"><strong id="count-review">—</strong><span>Требуют проверки</span></div>
-          <div class="metric-none"><strong id="count-no-match">—</strong><span>Без совпадения</span></div>
-        </div>
-        <p id="run-status" class="muted" role="status">Подготовка учебного набора.</p>
-
-        <div class="match-workspace">
-          <div class="match-picker">
-            <label for="status-filter">Строки RUS
-              <select id="status-filter">
-                <option value="all">Все результаты</option>
-                <option value="EXACT">Точные совпадения</option>
-                <option value="REVIEW">Требуют проверки</option>
-                <option value="NO_MATCH">Без совпадения</option>
-              </select>
-            </label>
-            <ul id="match-rows" aria-label="Строки RUS"></ul>
-          </div>
-          <article id="row-detail" class="match-detail" aria-labelledby="detail-heading">
-            <h3 id="detail-heading">Строка для проверки</h3>
-            <p id="detail-reason"></p>
-            <div class="image-comparison">
-              <figure>
-                <div class="photo-slot"><img id="rus-photo" width="120" height="84" alt="" hidden><span id="rus-placeholder">Фото отсутствует</span></div>
-                <figcaption id="rus-caption">RUS</figcaption>
-              </figure>
-              <figure>
-                <div class="photo-slot"><img id="it-photo" width="120" height="84" alt="" hidden><span id="it-placeholder">Выберите товар IT</span></div>
-                <figcaption id="it-caption">IT</figcaption>
-              </figure>
-            </div>
-            <label for="candidate-select">Товар IT для сравнения
-              <select id="candidate-select"></select>
-            </label>
-            <p id="candidate-method" class="muted"></p>
-            <p id="detail-field" class="detail-field" hidden></p>
-          </article>
-        </div>
-        <noscript><p>Для интерактивного сравнения нужен JavaScript. Файлы и готовый отчёт можно скачать ниже.</p></noscript>
-      </section>
-
-      <section class="panel fixture-files" aria-labelledby="files-title">
-        <h2 id="files-title">Учебные файлы</h2>
-        <p>В готовой копии XLSX для порога 8 заполнены 14 пустых ячеек в колонке C. Встроенные фото, оформление и порядок строк сохранились. Для старого формата XLS предусмотрен отчёт сопоставлений без записи в книгу.</p>
-        <div class="links">
-          <a href="files/IT.xlsx" download>Исходник IT.xlsx</a>
-          <a href="files/RUS.xlsx" download>Исходник RUS.xlsx</a>
-          <a href="files/RUS.xls" download>Тестовый RUS.xls</a>
-          <a href="files/RUS-result.xlsx" download>Результат RUS-result.xlsx</a>
-          <a href="files/report.json" download>Эталонный отчёт</a>
-        </div>
-        <button id="report-download" type="button" class="secondary" disabled>Скачать текущий отчёт JSON</button>
-      </section>
-    </main>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Сайт переехал</title>
+  <link rel="canonical" href="https://valorin777.github.io/xls-photo-match-demo/">
+  <script>location.replace("https://valorin777.github.io/xls-photo-match-demo/" + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://valorin777.github.io/xls-photo-match-demo/"></noscript>
+</head>
+<body><main><a href="https://valorin777.github.io/xls-photo-match-demo/">Открыть сайт</a></main></body>
 </html>
