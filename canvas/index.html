@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canvas | Контрольный стенд</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="./canvas.css">
+  <script src="./canvas.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <a href="../">Все демонстрации</a>
+      <h1>Проверка Canvas</h1>
+      <p class="lede">Нарисуйте линию, сохраните состояние и проверьте, как оно восстанавливается после ошибки.</p>
+      <p class="muted">Учебный пример. Сохранение и ошибка сервера моделируются в браузере. Для проверки проекта PHP/MySQL потребуются его ТЗ и исходники.</p>
+    </header>
+    <div class="workspace">
+      <section class="panel surface" aria-labelledby="drawing-title">
+        <h2 id="drawing-title">Холст</h2>
+        <p>Проведите по холсту мышью или пальцем. Для клавиатуры доступен тестовый штрих.</p>
+        <canvas id="drawing" aria-label="Учебный холст для рисования" width="720" height="470">
+          Ваш браузер не поддерживает Canvas. Добавьте тестовый штрих кнопкой ниже.
+        </canvas>
+        <div class="actions">
+          <button type="button" class="secondary" id="sample">Добавить тестовый штрих</button>
+          <button type="button" class="secondary" id="undo" disabled>Отменить штрих</button>
+          <button type="button" class="secondary" id="clear" disabled>Очистить холст</button>
+        </div>
+      </section>
+      <section class="panel inspector" aria-labelledby="inspector-title">
+        <h2 id="inspector-title">Сохранение</h2>
+        <dl class="state-list">
+          <div><dt>Штрихов на холсте</dt><dd id="stroke-count">0</dd></div>
+          <div><dt>Штрихов в снимке</dt><dd id="saved-count">0</dd></div>
+          <div><dt>Масштаб Canvas</dt><dd id="screen-scale">—</dd></div>
+        </dl>
+        <label class="toggle"><input id="fail-save" type="checkbox"> Имитировать ошибку сохранения</label>
+        <div class="actions">
+          <button type="button" id="save">Сохранить</button>
+          <button type="button" class="secondary" id="load" disabled>Загрузить снимок</button>
+        </div>
+        <p id="message" class="status" role="status">Добавьте штрих и сохраните снимок.</p>
+        <p class="muted">Снимок остаётся в этом браузере. При включённой имитации сбоя предыдущий снимок остаётся доступен.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
